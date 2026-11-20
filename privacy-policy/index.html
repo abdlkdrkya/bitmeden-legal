@@ -174,7 +174,7 @@
           silebileceğini açıklar.
         </p>
         <div class="meta" aria-label="Politika bilgileri">
-          <span class="pill">Son güncelleme: 4 Kasım 2026</span>
+          <span class="pill">Son güncelleme: 20 Kasım 2026</span>
           <span class="pill">Paket adı: app.bitmeden.mobile</span>
           <span class="pill">İletişim: support@bitmeden.app</span>
         </div>
@@ -185,8 +185,9 @@
           <h2>1. Bitmeden Ne Yapar?</h2>
           <p>
             Bitmeden, evdeki sık tüketilen ürünleri takip etmeye, alışveriş listesi oluşturmaya,
-            market alışverişini yönetmeye, hatırlatmalar kurmaya ve isteğe bağlı olarak fiyat
-            geçmişi tutmaya yardımcı olan bir mobil uygulamadır.
+            market alışverişini yönetmeye, hatırlatmalar kurmaya, ürünlerin son kullanma tarihlerini
+            izlemeye ve isteğe bağlı olarak fiyat geçmişi ile harcama özeti tutmaya yardımcı olan bir
+            mobil uygulamadır.
           </p>
           <p>
             Uygulama temel olarak cihaz üzerinde yerel veriyle çalışır. Hesap oluşturma veya bulut
@@ -199,19 +200,20 @@
           <ul>
             <li>Hesap bilgileri: e-posta adresi, görünen ad, dahili kullanıcı kimliği ve oturum bilgileri.</li>
             <li>Kimlik doğrulama bilgileri: giriş sırasında kullanılan parola sunucuya iletilir; parola düz metin olarak saklanmaz.</li>
-            <li>Ürün ve alışveriş listesi verileri: ürün adları, kategoriler, stok durumları, kritik ürün işaretleri, alışveriş listesi kalemleri, notlar, miktar/birim bilgileri ve liste şablonları.</li>
+            <li>Ürün ve alışveriş listesi verileri: ürün adları, kategoriler, stok durumları, kritik ürün işaretleri, kullanıcının girdiği son kullanma tarihleri ve ürün barkod numaraları, alışveriş listesi kalemleri, notlar, miktar/birim bilgileri ve liste şablonları.</li>
+            <li>Kamera görüntüsü: yalnızca kullanıcı barkod okutmayı veya fiş okutmayı başlattığında, kullanıcının izniyle kullanılır. Görüntü cihaz üzerinde işlenir: barkod okuma ve fişteki yazıların okunması (Google ML Kit metin tanıma) telefonda yapılır. Fiş fotoğrafı yalnızca okunması için uygulamanın geçici önbelleğinde tutulur; galeriye kaydedilmez, Bitmeden sunucularına ya da başka bir yere gönderilmez. Fişten okunan ürün ve fiyatlar, kullanıcı onaylamadan kaydedilmez.</li>
             <li>Hatırlatma tercihleri: ürün hatırlatma ayarları, haftalık kontrol tercihi ve bildirim saatleri.</li>
             <li>Fiyat ve alışveriş geçmişi: kullanıcının isteğe bağlı girdiği fiyat bilgileri ve market modu tamamlanma kayıtları.</li>
             <li>Satın alma bilgileri: Google Play üzerinden başlatılan Pro satın alma veya geri yüklemenin doğrulanması için satın alma belirteci, ürün kimliği, durum ve sona erme bilgisi sunucuda işlenebilir.</li>
             <li>Teknik veriler: uygulamanın API istekleri için gerekli bağlantı bilgileri ve sunucu güvenlik kayıtlarında işlenebilecek IP adresi, zaman damgası ve istek yolu.</li>
             <li>Hata raporları: uygulama beklenmedik bir hatayla karşılaştığında hata türü, uygulama içi kod konumları (fonksiyon adı ve satır/sütun), hatanın oluştuğu ekranın genel adı, uygulama ve işletim sistemi sürümü. Raporlar anonimdir: hesap, ev veya cihaz kimliği, IP adresi, hata mesajı, ürün adı, not ve e-posta gönderilmez veya saklanmaz. Raporlar yalnızca Bitmeden sunucularına gönderilir, 90 gün sonra otomatik silinir ve Ayarlar &gt; Kullanım ve hata istatistikleri kapatılarak durdurulabilir.</li>
-            <li>Kullanım istatistikleri: Ayarlar &gt; Kullanım ve hata istatistikleri açıkken uygulama içi etkileşimler (ör. görüntülenen ekran, ürün veya liste ekleme, ev oluşturma ve davet etme, Premium sayfasını görme, satın alma sonucu), bu kurulum için rastgele oluşturulan bir kimlik, hesapla giriş yapıldıysa dahili kullanıcı kimliği, oturum kimliği, uygulama ve işletim sistemi sürümü, dil, plan türü ve ev modu. Ürün adları, notlar, fiyat metinleri, e-posta adresi, davet kodları ve diğer serbest metinler gönderilmez. Bu ölçüm Ayarlar'dan istenildiği zaman kapatılabilir; kapatıldığında cihazda bekleyen istatistikler de silinir.</li>
+            <li>Kullanım istatistikleri: Ayarlar &gt; Kullanım ve hata istatistikleri açıkken uygulama içi etkileşimler (ör. görüntülenen ekran, ürün veya liste ekleme, ev oluşturma ve davet etme, Premium sayfasını görme, satın alma sonucu) ve bunlara ait sayı, kategori veya durum gibi sınırlı ayrıntılar (ör. eklenen ürün sayısı, ürün kategorisi, hata türü); bu kurulum için rastgele oluşturulan bir kimlik, hesapla giriş yapıldıysa dahili kullanıcı kimliği, oturum kimliği, uygulama ve işletim sistemi sürümü, cihaz türü, dil, plan türü ve ev modu. Ürün adları, notlar, fiyatlar, e-posta adresi, davet kodları, hata mesajları, ürün/ev/liste kayıt kimlikleri ve diğer serbest metinler gönderilmez; konum bilgisi çıkarılmaz. Bu ölçüm Ayarlar'dan istenildiği zaman kapatılabilir; kapatıldığında cihazda bekleyen istatistikler de silinir. Hesap silindiğinde, hesaba bağlı kullanım istatistikleri de ürün analitiği sağlayıcısından silinir.</li>
           </ul>
           <p>
-            Bitmeden konum, rehber, SMS, arama geçmişi, kamera, mikrofon, sağlık verisi veya cihaz
-            dosyalarına erişim istemez. Uygulamada reklam SDK'sı ve reklam kimliği kullanılmaz. Kullanım
+            Bitmeden kamerayı yalnızca yukarıda açıklanan barkod ve fiş okuma için kullanır. Konum,
+            rehber, SMS, arama geçmişi, mikrofon, sağlık verisi veya cihaz dosyalarına erişim istemez. Uygulamada reklam SDK'sı ve reklam kimliği kullanılmaz. Kullanım
             istatistikleri, ayrı bir SDK olmadan doğrudan ürün analitiği sağlayıcımız PostHog'un AB
-            veri merkezine gönderilir.
+            veri merkezine gönderilir; IP adresinden konum çıkarımı kapalıdır.
           </p>
         </section>
 
@@ -224,6 +226,8 @@
             <li>Pro satın alma veya geri yükleme işlemlerini Google Play üzerinden doğrulamak ve abonelik hakkını yönetmek.</li>
             <li>Hesap, oturum ve sunucu güvenliğini sağlamak; uygulama hatalarını tespit edip düzeltmek.</li>
             <li>Hangi özelliklerin kullanıldığını ve kurulumdan hesap açma, davet ve Premium'a kadar olan adımları toplu olarak ölçerek uygulamayı geliştirmek (Ayarlar'dan kapatılabilir).</li>
+            <li>Barkodu okutulan ürünün adını ve kategorisini önermek; son kullanma tarihi yaklaşan ürünler için uyarı vermek.</li>
+            <li>Kullanıcının isteğiyle verilerini PDF veya Excel (CSV) dosyası olarak dışa aktarmak. Dosya telefonda oluşturulur ve yalnızca kullanıcının seçtiği uygulama veya kişiyle paylaşılır.</li>
             <li>Kullanıcı destek taleplerine yanıt vermek.</li>
             <li>Uygulamanın güvenliğini, performansını ve hata takibini sağlamak.</li>
           </ul>
@@ -234,6 +238,11 @@
           <p>
             Hesap oluşturmadan kullanılan veriler cihazda saklanır. Cihazdaki yerel veriler,
             kullanıcı uygulamayı silene veya cihaz verilerini temizleyene kadar kalabilir.
+            Android cihaz yedeklemesi açıksa bu yerel verilerin bir kopyası (ürünler, listeler,
+            hazır listeler, fiyat ve alışveriş geçmişi, hatırlatma tercihleri) Android tarafından
+            kullanıcının kendi Google hesabındaki cihaz yedeğine ve yeni telefona aktarılabilir;
+            bu kopya Bitmeden sunucularına gönderilmez. Oturum bilgileri ve hesap verileri bu
+            yedeğe dahil edilmez. Yeni cihazda uygulama, yedeği geri yüklemeden önce kullanıcıya sorar.
           </p>
           <p>
             Hesap veya bulut tabanlı özellikler kullanıldığında ilgili hesap ve uygulama verileri
@@ -266,6 +275,8 @@
             <li>Kullanıcı satın alma veya geri yükleme başlattığında satın alma doğrulaması için Google Play ile.</li>
             <li>Ev paylaşımı etkinleştirildiğinde, ilgili ev içeriği kullanıcının seçtiği ev üyeleriyle.</li>
             <li>Kullanım istatistikleri açıksa, yukarıda belirtilen istatistik verileri ürün analitiği hizmet sağlayıcımız PostHog ile (AB veri merkezi).</li>
+            <li>Kullanıcı bir barkod okuttuğunda ve barkod evdeki ürünlerden biriyle eşleşmediğinde, ürün bilgisini bulmak için yalnızca barkod numarası açık ürün veritabanı Open Food Facts'e (openfoodfacts.org) gönderilir. Bu istekle hesap, ev veya kişisel bilgi gönderilmez; her internet isteğinde olduğu gibi cihazın IP adresi teknik olarak Open Food Facts'e ulaşır.</li>
+            <li>Fiş okuma için kullanılan Google ML Kit, fiş görüntüsünü veya içeriğini değil, bu özelliğin kullanımına ve performansına ilişkin teknik ölçümleri Google'a gönderebilir.</li>
             <li>Kullanıcı destek talebi gönderdiğinde destek ve e-posta hizmetleri tarafından.</li>
             <li>Yasal yükümlülük, güvenlik, dolandırıcılık önleme veya hakların korunması gerektiğinde yetkili kişi ve kurumlarla.</li>
           </ul>
